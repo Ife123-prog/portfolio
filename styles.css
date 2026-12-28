@@ -960,3 +960,59 @@ footer p {
         transition: none;
     }
 }
+
+
+/* NOVA project card */
+.nova-preview {
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: radial-gradient(circle at 80% 15%, #493b8d 0, transparent 38%), linear-gradient(135deg, #090b18, #17142d 60%, #292052);
+}
+
+.nova-screen {
+    width: 78%;
+    min-height: 76%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 12px;
+    padding: 24px;
+    background: rgba(8, 9, 24, .45);
+    box-shadow: 0 24px 50px rgba(0,0,0,.25);
+}
+
+.nova-wordmark {
+    color: #b7a8ff;
+    font-family: "Manrope", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 5px;
+}
+
+.nova-screen strong {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(22px, 3vw, 34px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+}
+
+.nova-caption {
+    color: #b8b5ce;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.project-source-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.project-source-link:hover {
+    text-decoration: underline;
+}
